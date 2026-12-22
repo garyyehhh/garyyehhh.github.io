@@ -1,5 +1,5 @@
 ---
-title: "Gradient Descent, One Step at a Time"
+title: "Gradient Descent"
 date: 2026-12-20
 updated: 2026-12-21
 course: "Cornell CS4780"
