@@ -270,7 +270,7 @@ $$
 \end{aligned}
 $$
 
-To get the average squared error back, we multiply everything by $\frac{2\sigma^2}{n}$. It is a positive constant, so the minimum does not move:
+To get the average squared error back, we multiply everything by $\frac{2\sigma^2}{n}$. It is a positive constant, so the minimum does not move. We can't just drop $\frac{1}{2\sigma^2}$ this time, because that would change the balance between the two terms. So $\sigma^2$ does not disappear here, it ends up inside $\lambda$:
 
 $$
 \boxed{
