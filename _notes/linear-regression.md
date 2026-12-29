@@ -177,7 +177,9 @@ $$
 \end{aligned}
 $$
 
-What is left is the squared gaps, with a minus sign and a constant in front. Maximizing a negative is the same as minimizing the positive, and multiplying by a positive constant does not move the minimum. So we can replace $\frac{1}{2\sigma^2}$ with any positive constant we like, and we choose $\frac{1}{n}$:
+What is left is the squared gaps, with a minus sign and a constant in front. Maximizing a negative is the same as minimizing the positive. And since we are minimizing with respect to $\mathbf{w}$, the constant $\frac{1}{2\sigma^2}$ is not relevant: it scales the loss, but it does not change which $\mathbf{w}$ gives the minimum. So we drop it.
+
+Then we divide by $n$. This does not change which $\mathbf{w}$ wins either, but now the loss is the average squared error, so the number we get actually means something:
 
 $$
 \boxed{
